@@ -1,7 +1,0 @@
-# Office temporary files
-~$*.xlsx
-~$*.docx
-
-# OS generated files
-.DS_Store
-Thumbs.db
